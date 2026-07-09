@@ -1,0 +1,9 @@
+dev\marshallBits\breakingBadApi\controllers\CharacterController.class
+dev\marshallBits\breakingBadApi\services\CharacterService.class
+dev\marshallBits\breakingBadApi\services\CharacterServiceImpl.class
+dev\marshallBits\breakingBadApi\models\CharacterStatus.class
+dev\marshallBits\breakingBadApi\repositories\CharacterRepository.class
+dev\marshallBits\breakingBadApi\dto\CharacterDTO.class
+dev\marshallBits\breakingBadApi\dto\CreateCharacterDTO.class
+dev\marshallBits\breakingBadApi\BreakingBadApiApplication.class
+dev\marshallBits\breakingBadApi\models\Character.class
